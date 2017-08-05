@@ -5,3 +5,22 @@ Welcome to the icfpc2017 wiki!
 http://ec2-13-114-31-190.ap-northeast-1.compute.amazonaws.com:8080/github-webhook
 
 fuji:hiroshima
+
+## lambdaduct
+
+https://icfpcontest2017.github.io/post/lambdaduct/
+
+```sh
+> brew install opam
+> opam init
+> opam pin add lambda-duct https://github.com/icfpcontest2017/lambda-duct.git
+> eval $(opam config env)                                                                                                                                                              
+```
+
+port や log は適当に変えて下さい
+
+```sh
+> cd pass
+> make
+> lamduct --log-level 3 --game-port 9112 --client-instance-logfile log ./pass                                                                                           
+```
