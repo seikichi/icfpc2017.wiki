@@ -6,6 +6,18 @@ http://ec2-13-114-31-190.ap-northeast-1.compute.amazonaws.com:8080/github-webhoo
 
 fuji:hiroshima
 
+## Play Log
+
+set `PUNTER_LOG_FILE` env var and run any punter. For example, 
+
+```sh
+> export PUNTER_LOG_FILE='/tmp/punter-#{punter_id}.log'
+> ./simulator map/lambda.json ./pass/punter ./greedy/greedy
+> ls /tmp
+punter-0.log
+punter-1.log
+```
+
 ## Web Page
 
 https://boiling-beyond-48562.herokuapp.com/viewer
