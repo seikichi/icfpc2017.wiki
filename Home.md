@@ -1,5 +1,9 @@
 Welcome to the icfpc2017 wiki!
 
+## AI 対戦
+
+いつものやる気が足りないやつは [CI](http://ec2-13-114-31-190.ap-northeast-1.compute.amazonaws.com:8080/job/battle-internal-punters-by-simulator/%E3%83%97%E3%83%AD%E3%83%83%E3%83%88/)．[中身](https://github.com/seikichi/icfpc2017/blob/master/bin/ci-battle-punters)．
+
 ## CI
 
 http://ec2-13-114-31-190.ap-northeast-1.compute.amazonaws.com:8080/github-webhook
