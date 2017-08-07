@@ -8,8 +8,6 @@ Welcome to the icfpc2017 wiki!
 
 http://ec2-13-114-31-190.ap-northeast-1.compute.amazonaws.com:8080/github-webhook
 
-fuji:hiroshima
-
 ## Play Log
 
 set `PUNTER_LOG_FILE` env var and run any punter. For example, 
@@ -25,8 +23,6 @@ punter-1.log
 ## Web Page
 
 https://boiling-beyond-48562.herokuapp.com/viewer
-
-fuji:hiroshima
 
 ## lambdaduct
 
